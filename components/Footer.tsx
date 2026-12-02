@@ -50,6 +50,7 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <p className="mt-6 max-w-xs text-sm leading-relaxed text-navy-200">Need repairs at home? <a href="https://saharmotorworks.com" className="font-semibold text-white underline underline-offset-4 hover:text-brand-400">Sahar Motorworks</a>, our mobile mechanic, comes to you.</p>
         </nav>
 
         {/* Contact */}
