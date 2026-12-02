@@ -14,12 +14,14 @@ import {
   Check,
   Phone,
   Clock,
+  Truck,
+  ArrowRight,
 } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Auto Service & Repairs",
   description:
-    "Trusted in-house auto service and repairs at Sahar Motors in Langley, BC — maintenance, brakes, tires, diagnostics, inspections and more. Book your appointment today.",
+    "Trusted in-house auto service and repairs at Sahar Motors in Langley, BC: maintenance, brakes, tires, diagnostics, inspections and more. Book your appointment today.",
   alternates: { canonical: "/services/" },
 };
 
@@ -32,7 +34,7 @@ const services = [
   {
     icon: Cog,
     title: "Brakes & Suspension",
-    text: "Pads, rotors, shocks and struts — repaired and replaced.",
+    text: "We repair and replace pads, rotors, shocks and struts.",
   },
   {
     icon: Car,
@@ -71,7 +73,7 @@ export default function ServicesPage() {
     <>
       <PageHeader
         title="Service & Repairs"
-        subtitle="We don't just sell cars — we keep them running. Trusted, fairly-priced service on most makes and models, whether you bought from us or not."
+        subtitle="We don't just sell cars. We keep them running. Trusted, fairly-priced service on most makes and models, whether you bought from us or not."
         breadcrumb={[{ label: "Home", href: "/" }, { label: "Services" }]}
       />
 
@@ -94,6 +96,36 @@ export default function ServicesPage() {
                 </div>
               </Reveal>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* Mobile service: Sahar Motorworks */}
+      <section className="bg-white pb-16 sm:pb-20">
+        <Container>
+          <div className="flex flex-col items-center justify-between gap-6 rounded-2xl bg-gradient-to-r from-brand-600 to-brand-500 px-8 py-10 text-center text-white shadow-xl sm:px-12 lg:flex-row lg:text-left">
+            <div className="flex flex-col items-center gap-5 lg:flex-row lg:items-start">
+              <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-white/15">
+                <Truck size={28} />
+              </span>
+              <div>
+                <h2 className="text-2xl font-extrabold sm:text-3xl">
+                  Can&apos;t bring your car in?
+                </h2>
+                <p className="mt-2 max-w-xl text-white/90">
+                  Our mobile mechanic, Sahar Motorworks, comes to your home or
+                  work anywhere in the Lower Mainland. Oil changes, brakes,
+                  diagnostics and pre-purchase inspections, done in your
+                  driveway.
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://saharmotorworks.com"
+              className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-white px-6 py-3 text-base font-semibold text-brand-600 transition-colors hover:bg-navy-50"
+            >
+              Visit saharmotorworks.com <ArrowRight size={18} />
+            </a>
           </div>
         </Container>
       </section>
@@ -223,7 +255,7 @@ export default function ServicesPage() {
                     <li key={h.day} className="flex justify-between gap-4">
                       <span className="text-slate-600">{h.day}</span>
                       <span className="font-medium text-navy-900">
-                        {h.open && h.close ? `${h.open} – ${h.close}` : "Closed"}
+                        {h.open && h.close ? `${h.open} to ${h.close}` : "Closed"}
                       </span>
                     </li>
                   ))}
@@ -235,7 +267,7 @@ export default function ServicesPage() {
                   <Check size={16} /> Service on any make
                 </h3>
                 <p className="mt-1.5 text-sm text-green-800/90">
-                  You don&apos;t have to buy from us to service with us — all
+                  You don&apos;t have to buy from us to service with us. All
                   makes and models are welcome.
                 </p>
               </div>

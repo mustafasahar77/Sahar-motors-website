@@ -15,7 +15,7 @@ import {
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `Learn about Sahar Motors — a family-owned used-car dealership in ${site.address.city}, ${site.address.province} built on honesty, value, and trusted service.`,
+  description: `Learn about Sahar Motors, a family-owned used-car dealership in ${site.address.city}, ${site.address.province} built on honesty, value, and trusted service.`,
   alternates: { canonical: "/about/" },
 };
 
@@ -33,7 +33,7 @@ const values = [
   {
     icon: Users,
     title: "Family-Run Care",
-    text: "We're a local, family business — not a faceless chain. Your experience matters to us.",
+    text: "We're a local, family business, not a faceless chain. Your experience matters to us.",
   },
   {
     icon: Wrench,
@@ -80,7 +80,7 @@ export default function AboutPage() {
                   As a family-owned and operated business in {site.address.city},{" "}
                   {site.address.province}, we take pride in a no-pressure,
                   honest approach. We hand-pick and inspect every vehicle on our
-                  lot, and we&apos;re upfront about pricing and condition — because
+                  lot, and we&apos;re upfront about pricing and condition, because
                   we want you to feel confident in your purchase.
                 </p>
                 <p>

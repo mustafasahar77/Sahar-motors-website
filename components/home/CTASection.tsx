@@ -14,7 +14,7 @@ export default function CTASection() {
             </h2>
             <p className="mt-2 max-w-xl text-white/90">
               Browse our inventory online or stop by the lot in{" "}
-              {site.address.city}. Our team is happy to help — no pressure, ever.
+              {site.address.city}. Our team is happy to help. No pressure, ever.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap justify-center gap-3">

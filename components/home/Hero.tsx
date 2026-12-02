@@ -34,7 +34,7 @@ export default function Hero({ makes, bodyTypes, vehicleCount }: HeroProps) {
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-navy-100">
             Quality pre-owned vehicles, honest pricing, and trusted in-house
-            service — all under one roof at {site.name}.
+            service, all under one roof at {site.name}.
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">

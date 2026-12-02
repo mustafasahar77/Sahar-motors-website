@@ -7,7 +7,7 @@ import { Phone, Mail, MapPin, Clock } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Get in touch with Sahar Motors in ${site.address.city}, ${site.address.province}. Call, email, or visit our lot — we're happy to help.`,
+  description: `Get in touch with Sahar Motors in ${site.address.city}, ${site.address.province}. Call, email, or visit our lot. We're happy to help.`,
   alternates: { canonical: "/contact/" },
 };
 
@@ -98,7 +98,7 @@ export default function ContactPage() {
                           <span>{h.day}</span>
                           <span>
                             {h.open && h.close
-                              ? `${h.open} – ${h.close}`
+                              ? `${h.open} to ${h.close}`
                               : "Closed"}
                           </span>
                         </li>
@@ -130,7 +130,7 @@ export default function ContactPage() {
               </p>
               <div className="mt-6">
                 <ContactForm
-                  subject="General Inquiry — Sahar Motors Website"
+                  subject="General Inquiry: Sahar Motors Website"
                   messagePlaceholder="How can we help you today?"
                 />
               </div>

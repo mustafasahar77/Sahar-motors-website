@@ -11,7 +11,7 @@ const items = [
   {
     icon: Tag,
     title: "Honest, Affordable Pricing",
-    text: "Fair, transparent prices with no hidden surprises — making ownership accessible for everyone.",
+    text: "Fair, transparent prices with no hidden surprises, making ownership accessible for everyone.",
   },
   {
     icon: Wrench,
@@ -21,7 +21,7 @@ const items = [
   {
     icon: Users,
     title: "No-Pressure Experience",
-    text: "A friendly, family-run dealership focused on finding the right fit for you — not a hard sell.",
+    text: "A friendly, family-run dealership focused on finding the right fit for you, not a hard sell.",
   },
 ];
 

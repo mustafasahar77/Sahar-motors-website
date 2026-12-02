@@ -22,12 +22,12 @@ export default function ServicesTeaser() {
                 Repairs
               </span>
               <h2 className="mt-4 text-3xl font-extrabold text-navy-900">
-                We don&apos;t just sell cars — we keep them running.
+                We don&apos;t just sell cars. We keep them running.
               </h2>
               <p className="mt-3 leading-relaxed text-slate-600">
                 Our in-house service team handles everything from routine
                 maintenance to repairs, so you have a trusted partner for the
-                life of your vehicle — whether you bought it from us or not.
+                life of your vehicle, whether you bought it from us or not.
               </p>
               <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {services.map((s) => (
@@ -62,7 +62,7 @@ export default function ServicesTeaser() {
                     Fair, upfront quotes
                   </dt>
                   <dd className="mt-1 text-sm text-navy-200">
-                    No surprises — we explain what your vehicle needs and what it
+                    No surprises. We explain what your vehicle needs and what it
                     costs before any work begins.
                   </dd>
                 </div>

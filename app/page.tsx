@@ -10,7 +10,7 @@ import { computeFacets } from "@/lib/filters";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  description: `Shop quality pre-owned vehicles in ${site.address.city}, ${site.address.province} at honest, affordable prices — plus trusted in-house auto service. Browse the Sahar Motors inventory and get in touch today.`,
+  description: `Shop quality pre-owned vehicles in ${site.address.city}, ${site.address.province} at honest, affordable prices, plus trusted in-house auto service. Browse the Sahar Motors inventory and get in touch today.`,
   openGraph: {
     description: `Quality used cars and trusted in-house service in ${site.address.city}, ${site.address.province}. Browse the Sahar Motors inventory.`,
   },

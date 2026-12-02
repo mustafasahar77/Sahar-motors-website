@@ -50,7 +50,6 @@ export default function Footer() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 max-w-xs text-sm leading-relaxed text-navy-200">Need repairs at home? <a href="https://saharmotorworks.com" className="font-semibold text-white underline underline-offset-4 hover:text-brand-400">Sahar Motorworks</a>, our mobile mechanic, comes to you.</p>
         </nav>
 
         {/* Contact */}
@@ -106,7 +105,7 @@ export default function Footer() {
               <li key={h.day} className="flex justify-between gap-4">
                 <span className="text-navy-200">{h.day}</span>
                 <span className="text-navy-300">
-                  {h.open && h.close ? `${h.open} – ${h.close}` : "Closed"}
+                  {h.open && h.close ? `${h.open} to ${h.close}` : "Closed"}
                 </span>
               </li>
             ))}

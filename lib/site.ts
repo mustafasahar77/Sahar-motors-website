@@ -16,7 +16,7 @@ export const site = {
   legalName: "Sahar Brothers Enterprise Ltd.",
   tagline: "Making Car Ownership Easy and Affordable",
   description:
-    "Sahar Motors is a family-run used-car dealership in Langley, BC offering quality pre-owned vehicles at honest, affordable prices — plus trusted in-house service and repairs.",
+    "Sahar Motors is a family-run used-car dealership in Langley, BC offering quality pre-owned vehicles at honest, affordable prices, plus trusted in-house service and repairs.",
 
   // The canonical production URL. Update this to the real domain before launch
   // so SEO tags, sitemap and structured data point at the right place.

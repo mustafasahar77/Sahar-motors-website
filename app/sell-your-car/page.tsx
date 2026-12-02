@@ -17,7 +17,7 @@ const steps = [
   {
     icon: ShieldCheck,
     title: "Tell us about it",
-    text: "Share your vehicle's details using the form below — it only takes a minute.",
+    text: "Share your vehicle's details using the form below. It only takes a minute.",
   },
   {
     icon: DollarSign,
@@ -27,7 +27,7 @@ const steps = [
   {
     icon: Check,
     title: "Get paid or trade up",
-    text: "Accept and we'll handle the paperwork — sell outright or put it toward your next vehicle.",
+    text: "Accept and we'll handle the paperwork. Sell outright or put it toward your next vehicle.",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function SellYourCarPage() {
     <>
       <PageHeader
         title="Sell or Trade Your Car"
-        subtitle="Get a fair, no-pressure offer for your vehicle — whether you're selling outright or trading up to something from our lot."
+        subtitle="Get a fair, no-pressure offer for your vehicle, whether you're selling outright or trading up to something from our lot."
         breadcrumb={[
           { label: "Home", href: "/" },
           { label: "Sell Your Car" },
@@ -217,7 +217,7 @@ export default function SellYourCarPage() {
                           className={`${fieldClass} uppercase placeholder:normal-case`}
                         />
                         <p className="mt-1 text-xs text-slate-500">
-                          17-character Vehicle Identification Number — optional,
+                          17-character Vehicle Identification Number. Optional,
                           but it speeds up an accurate offer.
                         </p>
                       </div>

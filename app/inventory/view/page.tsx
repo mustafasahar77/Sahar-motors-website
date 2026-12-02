@@ -28,11 +28,11 @@ const smsHref = (message: string) =>
 
 const statusNotice: Record<string, { label: string; className: string } | undefined> = {
   pending: {
-    label: "Sale Pending — contact us to join the waitlist for similar vehicles.",
+    label: "Sale Pending. Contact us to join the waitlist for similar vehicles.",
     className: "border-amber-200 bg-amber-50 text-amber-800",
   },
   sold: {
-    label: "This vehicle has sold — but we get similar ones in regularly. Reach out!",
+    label: "This vehicle has sold, but we get similar ones in regularly. Reach out!",
     className: "border-slate-300 bg-slate-100 text-slate-700",
   },
 };
@@ -243,8 +243,8 @@ export default function VehicleViewPage() {
         <Car size={44} className="mx-auto text-slate-300" />
         <h1 className="mt-4 text-2xl font-extrabold text-navy-900">Vehicle not found</h1>
         <p className="mx-auto mt-2 max-w-md text-sm text-slate-600">
-          This listing may have sold or been removed. Browse our current inventory —
-          we get new vehicles in regularly.
+          This listing may have sold or been removed. Browse our current inventory. We
+          get new vehicles in regularly.
         </p>
         <Link
           href="/inventory/"

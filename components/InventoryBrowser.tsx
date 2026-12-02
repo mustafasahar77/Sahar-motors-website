@@ -249,7 +249,7 @@ export default function InventoryBrowser({ vehicles, facets }: Props) {
                 No vehicles match your search
               </h3>
               <p className="mx-auto mt-1 max-w-md text-sm text-slate-600">
-                Try widening your filters, or contact us — we get new inventory
+                Try widening your filters, or contact us. We get new inventory
                 in regularly and can help you find the right vehicle.
               </p>
               {activeCount > 0 && (
@@ -381,7 +381,7 @@ function FilterControls({
             placeholder={facets.priceMin ? `$${formatNumber(facets.priceMin)}` : "Min"}
             onChange={(n) => patch({ minPrice: n })}
           />
-          <span className="text-slate-400">–</span>
+          <span className="text-slate-400">to</span>
           <NumberField
             label="Max price"
             value={filters.maxPrice}
@@ -400,7 +400,7 @@ function FilterControls({
             placeholder={facets.yearMin ? String(facets.yearMin) : "From"}
             onChange={(n) => patch({ minYear: n })}
           />
-          <span className="text-slate-400">–</span>
+          <span className="text-slate-400">to</span>
           <NumberField
             label="Max year"
             value={filters.maxYear}

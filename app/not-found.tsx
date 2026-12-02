@@ -9,7 +9,7 @@ export default function NotFound() {
       <Container className="flex min-h-[60vh] flex-col items-center justify-center py-20 text-center">
         <Car size={56} className="text-navy-300" />
         <p className="mt-6 text-sm font-bold uppercase tracking-widest text-brand-600">
-          404 — Page not found
+          404: Page not found
         </p>
         <h1 className="mt-2 text-3xl font-extrabold text-navy-900 sm:text-4xl">
           We couldn&apos;t find that page

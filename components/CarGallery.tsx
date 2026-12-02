@@ -74,7 +74,7 @@ export default function CarGallery({ images, title }: CarGalleryProps) {
         >
           <VehicleImage
             src={photos[index]}
-            alt={`${title} — photo ${index + 1} of ${count}`}
+            alt={`${title}, photo ${index + 1} of ${count}`}
             priority
             className="h-full w-full object-cover"
           />
@@ -175,7 +175,7 @@ export default function CarGallery({ images, title }: CarGalleryProps) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={photos[index] || "/inventory/placeholder-navy.svg"}
-              alt={`${title} — photo ${index + 1} of ${count}`}
+              alt={`${title}, photo ${index + 1} of ${count}`}
               className="max-h-full max-w-full select-none object-contain"
               draggable={false}
             />
